@@ -8,7 +8,7 @@
 # Keep the quotes around text: they stop a colon in a title from breaking the page.
 
 large_heading: "Spectral representations"
-large_intro: "Representations as the principal directions of some task-specific operator."
+large_intro: "Representations as the principal directions of some task-specific operator: from hierarchies to generative and world models."
 
 large:
   - title: "Learning World Models with Contingent Self-Prediction"
