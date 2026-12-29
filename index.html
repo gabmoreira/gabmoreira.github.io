@@ -22,6 +22,9 @@ layout: null
 <header>
   <div>
     <h1>{{ me.headline }}</h1>
+    {%- if me.subtitle %}
+    <p class="subtitle">{{ me.subtitle }}</p>
+    {%- endif %}
     {%- for paragraph in me.bio %}
     <p>{{ paragraph }}</p>
     {%- endfor %}
