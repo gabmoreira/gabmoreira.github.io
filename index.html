@@ -41,6 +41,13 @@ layout: null
 </header>
 
 <main>
+  {%- if papers.large_heading %}
+  <section>
+    <h2>{{ papers.large_heading }}</h2>
+    <p>{{ papers.large_intro }}</p>
+  </section>
+  {%- endif %}
+
   {%- for paper in papers.large %}
   <article>
     <img src="img/{{ paper.image }}" alt="{{ paper.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
