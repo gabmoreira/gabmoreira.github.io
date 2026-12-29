@@ -59,7 +59,7 @@ article a:focus-visible { outline: 0 }
 article:has(a:focus-visible) { outline: 2px solid var(--red); outline-offset: 4px }
 
 /* Very short windows: let the bio scroll instead of cutting it off */
-@media (max-height: 700px) {
+@media (max-height: 750px) {
   header { position: static; height: auto; min-height: 0; align-self: start }
 }
 @media (max-width: 1080px) {
