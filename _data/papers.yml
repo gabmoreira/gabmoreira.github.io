@@ -29,7 +29,7 @@ large:
   - title: "Native Hierarchical and Compositional Representations with Subspace Embeddings"
     venue: "KDD 2026"
     link: https://arxiv.org/abs/2508.16687
-    about: "Concepts become subspaces instead of vectors, so one can contain another: intersections, unions and negations have simple expressions."
+    about: "Concepts become subspaces instead of vectors, so one can contain another: intersections, unions and negations of embeddings become possible."
     authors: "Moreira, Marinho, Marques, Costeira, Xiong"
     image: bowls.webp
     alt: "Five bowls nested inside one another, seen from above"
@@ -37,7 +37,7 @@ large:
   - title: "Learning Visual-Semantic Subspace Representations"
     venue: "AISTATS 2025"
     link: https://proceedings.mlr.press/v258/moreira25a.html
-    about: "Image embeddings where logical propositions correspond to orthogonal projection operators."
+    about: "A nuclear norm loss function for learning embeddings where logical propositions correspond to orthogonal projection operators."
     authors: "Moreira, Marques, Costeira, Hauptmann"
     image: planes.webp
     alt: "Three translucent coloured planes crossing"
