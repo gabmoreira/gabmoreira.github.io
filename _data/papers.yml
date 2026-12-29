@@ -8,7 +8,7 @@
 # Keep the quotes around text: they stop a colon in a title from breaking the page.
 
 large_heading: "Spectral representations"
-large_intro: "The work behind my PhD thesis."
+large_intro: "Representations as the principal directions of some task-specific operator."
 
 large:
   - title: "Learning World Models with Contingent Self-Prediction"
@@ -21,7 +21,7 @@ large:
   - title: "Spectral Guidance for Flexible and Efficient Control of Diffusion Models"
     venue: "ICML 2026"
     link: https://proceedings.mlr.press/v306/moreira26a.html
-    about: "Steer a diffusion model with labels, text or masks, without retraining or backpropagating through the denoiser."
+    about: "Learn the intrinsic coordinates of the image manifold once and steer a diffusion model with labels, text or masks, without retraining or backpropagation."
     authors: "Moreira, Marques, Costeira, Xiong"
     image: bridge.webp
     alt: "A red arched bridge over dark water, emerging from coloured noise"
@@ -29,7 +29,7 @@ large:
   - title: "Native Hierarchical and Compositional Representations with Subspace Embeddings"
     venue: "KDD 2026"
     link: https://arxiv.org/abs/2508.16687
-    about: "Concepts become subspaces instead of points, so one can contain another, and “and” and “not” are operations on them."
+    about: "Concepts become subspaces instead of vectors, so one can contain another: intersections, unions and negations have simple expressions."
     authors: "Moreira, Marinho, Marques, Costeira, Xiong"
     image: bowls.webp
     alt: "Five bowls nested inside one another, seen from above"
@@ -37,7 +37,7 @@ large:
   - title: "Learning Visual-Semantic Subspace Representations"
     venue: "AISTATS 2025"
     link: https://proceedings.mlr.press/v258/moreira25a.html
-    about: "Image representations where logical propositions correspond to projections."
+    about: "Image embeddings where logical propositions correspond to orthogonal projection operators."
     authors: "Moreira, Marques, Costeira, Hauptmann"
     image: planes.webp
     alt: "Three translucent coloured planes crossing"
