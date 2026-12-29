@@ -1,0 +1,71 @@
+---
+layout: null
+---
+{%- assign me = site.data.about -%}
+{%- assign papers = site.data.papers -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ site.title }}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ site.description }}">
+<meta property="og:title" content="{{ site.title }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:image" content="{{ site.url }}/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>{{ me.headline }}</h1>
+    {%- for paragraph in me.bio %}
+    <p>{{ paragraph }}</p>
+    {%- endfor %}
+  </div>
+  <div class="contact">
+    <img src="img/{{ me.photo }}" alt="{{ site.title }}">
+    <ul>
+      <li><a href="mailto:{{ me.email }}">{{ me.email }}</a></li>
+      {%- for link in me.links %}
+      <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</header>
+
+<main>
+  {%- for paper in papers.large %}
+  <article>
+    <img src="img/{{ paper.image }}" alt="{{ paper.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+    <h2>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h2>
+    <span class="venue">{{ paper.venue }}</span>
+    {%- if paper.about %}
+    <p>{{ paper.about }}</p>
+    {%- endif %}
+    {%- if paper.authors %}
+    <p class="authors">{{ paper.authors }}</p>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+
+  <section>
+    <h2>{{ papers.small_heading }}</h2>
+    <p>{{ papers.small_intro }}</p>
+    <div class="row">
+      {%- for paper in papers.small %}
+      <article>
+        <img src="img/{{ paper.image }}" alt="{{ paper.alt | escape }}" loading="lazy">
+        <h3>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
+        <p>{{ paper.venue }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

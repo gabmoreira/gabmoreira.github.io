@@ -1,0 +1,22 @@
+# Each bio paragraph starts with "- >-", with its text indented on the next line.
+
+headline: >-
+  Gabriel Moreira
+
+bio:
+  - >-
+    I’m finishing my PhD at Carnegie Mellon and Instituto Superior Técnico, advised by Chenyan Xiong, João Paulo Costeira and Manuel Marques.
+  - >-
+    Before and in between, I worked on 3D generation at Meta Reality Labs in Zurich and on vision-based navigation at Airbus in Toulouse, and picked up two master’s degrees in aerospace engineering.
+
+photo: gabriel.webp
+
+email: gmoreira@cs.cmu.edu
+
+links:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=p_NbrpcAAAAJ
+  - name: GitHub
+    url: https://github.com/gabmoreira
+  - name: CV
+    url: assets/pdf/Gabriel_Moreira_CV.pdf
