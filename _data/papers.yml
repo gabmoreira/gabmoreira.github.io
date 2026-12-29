@@ -7,17 +7,21 @@
 #   alt                   what the picture shows, for blind readers
 # Keep the quotes around text: they stop a colon in a title from breaking the page.
 
+large_heading: "Spectral representations"
+large_intro: "The work behind my PhD thesis."
+
 large:
-  - title: "Learning World Models with Contingent Self-Prediction" # TODO: final title, authors and link
+  - title: "Learning World Models with Contingent Self-Prediction"
     venue: "ICLR 2027"
     image: world.webp
     alt: "A red ball bouncing across a yellow room, its possible next positions dissolving into grain along two paths"
+    about: "On ArXiv soon!"
     authors: "Moreira, Du, Marques, Costeira, Xiong"
 
   - title: "Spectral Guidance for Flexible and Efficient Control of Diffusion Models"
     venue: "ICML 2026"
     link: https://proceedings.mlr.press/v306/moreira26a.html
-    about: "Steers a diffusion model with labels, text or masks, without retraining it or backpropagating through the denoiser."
+    about: "Steer a diffusion model with labels, text or masks, without retraining or backpropagating through the denoiser."
     authors: "Moreira, Marques, Costeira, Xiong"
     image: bridge.webp
     alt: "A red arched bridge over dark water, emerging from coloured noise"
@@ -41,6 +45,7 @@ large:
   - title: "Hyperbolic vs Euclidean Embeddings in Few-Shot Learning: Two Sides of the Same Coin"
     venue: "WACV 2024"
     link: https://openaccess.thecvf.com/content/WACV2024/papers/Moreira_Hyperbolic_vs_Euclidean_Embeddings_in_Few-Shot_Learning_Two_Sides_of_WACV_2024_paper.pdf
+    about: "Does the hierarchical nature of hyperbolic space really help few-shot image recognition?"
     authors: "Moreira, Marques, Costeira, Hauptmann"
     image: disc.webp
     alt: "A disc tiled with triangles that shrink towards its edge"
