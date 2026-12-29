@@ -1,13 +1,18 @@
 # Each bio paragraph starts with "- >-", with its text indented on the next line.
 
 headline: >-
-  Gabriel Moreira
+  Gabriel A Moreira
+
+subtitle: >-
+  Machine learning researcher
 
 bio:
   - >-
+    I study how generative models and world models represent what they know. Get that right, and they’re easier to steer and better at guessing what happens next.
+  - >-
     I’m finishing my PhD at Carnegie Mellon and Instituto Superior Técnico, advised by Chenyan Xiong, João Paulo Costeira and Manuel Marques.
   - >-
-    Before and in between, I worked on 3D generation at Meta Reality Labs in Zurich and on vision-based navigation at Airbus in Toulouse, and picked up two master’s degrees in aerospace engineering.
+    Along the way, I worked on 3D generation at Meta Reality Labs in Zurich. Many years ago, I picked up two master’s degrees in aerospace engineering and researched vision-based navigation at Airbus Defence and Space in Toulouse.
 
 photo: gabriel.webp
 
