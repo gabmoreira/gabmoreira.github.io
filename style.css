@@ -47,6 +47,9 @@ section > p { margin: 6px 0 22px }
 .row p { font-size: .9em }
 h3 { font: 600 clamp(17px, 1.2vw, 22px)/1.14 var(--headline); margin: 10px 0 4px }
 
+/* Closes the papers column, level with the bottom of the photo */
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; margin-top: clamp(44px, 5vw, 76px); padding-top: 12px; border-top: 1px solid #000; font-size: .9em; line-height: 1.2 }
+
 /* The title's link stretches over the whole paper, picture included */
 article { position: relative }
 article a { text-decoration-color: transparent }
